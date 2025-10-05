@@ -1,0 +1,205 @@
+/* HomePage.css */
+
+/* --- Global Section Padding --- */
+.section-padding {
+    padding: 80px 0;
+}
+
+/* --- Section Titles --- */
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+.section-title h2 {
+    font-size: 36px;
+}
+.section-title p {
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* --- Text Center --- */
+.text-center {
+    text-align: center;
+}
+
+/* --- Hero Section --- */
+.hero {
+    background-image: url('https://images.unsplash.com/photo-1554224155-1696413565d3?q=80&w=2070&auto=format&fit=crop'); /* Placeholder image */
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    padding: 120px 0;
+    text-align: center;
+    position: relative;
+}
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 31, 63, 0.7); /* Dark Navy Blue overlay */
+}
+.hero .container {
+    position: relative;
+}
+.hero h1 {
+    font-size: 52px;
+    color: #ffffff;
+}
+.hero .sub-headline {
+    font-size: 20px;
+    max-width: 800px;
+    margin: 20px auto 40px auto;
+    opacity: 0.9;
+}
+
+/* --- Shared Grid Styles --- */
+.philosophy-grid, .challenge-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    text-align: center;
+    flex-wrap: wrap;
+}
+.icon-placeholder {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+/* --- Challenge Section --- */
+.challenge-section {
+    background-color: #f8f9fa; /* Light neutral color */
+}
+
+/* --- Solution Section --- */
+.solution-grid {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+.solution-image {
+    flex: 1;
+}
+.solution-image img {
+    width: 100%;
+    border-radius: 8px;
+}
+.solution-content {
+    flex: 1;
+}
+.btn-primary {
+    background-color: #0d2c54; /* Primary color */
+    color: #ffffff;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.btn-primary:hover {
+    background-color: #00152b;
+    color: #ffffff;
+}
+
+/* --- Partners Section --- */
+.partners-section {
+    background-color: #f8f9fa; /* Light neutral color */
+}
+.partners-logo-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+.partners-logo-grid img {
+    filter: grayscale(100%);
+    opacity: 0.7;
+    transition: all 0.3s ease;
+}
+.partners-logo-grid img:hover {
+    filter: grayscale(0%);
+    opacity: 1;
+}
+.link-styled {
+    font-weight: bold;
+    color: #0d2c54; /* Primary color */
+    text-decoration: none;
+}
+.link-styled:hover {
+    text-decoration: underline;
+}
+
+/* --- Testimonial Section --- */
+.testimonial-grid {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+.testimonial-card {
+    background-color: #f8f9fa;
+    padding: 40px;
+    border-radius: 8px;
+    border-left: 5px solid #ff9900; /* Accent color */
+    flex: 1;
+}
+.testimonial-card blockquote {
+    font-size: 18px;
+    font-style: italic;
+    margin: 0 0 20px 0;
+}
+.testimonial-card cite {
+    font-weight: bold;
+    font-style: normal;
+    color: #0d2c54; /* Primary color */
+}
+
+/* --- Final CTA Section --- */
+.final-cta-section {
+    background-color: #0d2c54;
+    color: #ffffff;
+    text-align: center;
+}
+.final-cta-section h1 {
+    color: #ffffff;
+}
+.final-cta-section p {
+    font-size: 18px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 30px;
+}
+
+/* --- Buttons --- */
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.btn-accent {
+    background-color: #ff9900;
+    color: #fff;
+}
+.btn-accent:hover {
+    background-color: #cc7a00;
+    color: #fff;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+    .philosophy-grid, .challenge-grid, .solution-grid, .testimonial-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    .solution-content, .solution-image {
+        width: 100%;
+    }
+}
